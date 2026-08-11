@@ -1,14 +1,44 @@
-<h1 align="center">Hi 👋, I'm Edigi Akshay Goud</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 📷 Camera Mini Project
 
-- 📫 How to reach me **edigiakshaygoud@gmail.com**
+A simple **Camera-themed mini project** built using **HTML and CSS**. This project demonstrates a clean webpage layout with a camera image and custom styling.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## 🚀 Features
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-</a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> </p>
+- Camera-themed webpage design
+- Responsive and clean layout
+- Custom CSS styling
+- Uses a local camera image asset
+- Beginner-friendly HTML and CSS project
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+
+## 📂 Project Structure
+
+```text
+camera/
+├── miniproject.html   # Main HTML file
+├── miniproject.css    # Styling file
+├── camera.jpg         # Camera image
+└── README.md          # Project documentation
+```
+
+## ▶️ How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/akshaygoud2047/camera.git
+```
+
+2. Open the project folder.
+3. Open `miniproject.html` in your web browser.
+
+## 👨‍💻 Author
+
+**Edigi Akshay Goud**
+
+- GitHub: [@akshaygoud2047](https://github.com/akshaygoud2047)
+- Email: edigiakshaygoud@gmail.com
